@@ -52,8 +52,8 @@
 
 | Experience | Date | Time | Notes |
 |------------|------|------|------|
-| La Maddalena Boat | May 5 | 10:00 AM | Ref: GYGN6B8BY6MM |
-| Cala Gonone Boat | May 8 | 9:30 AM | 7 hrs |
+| La Maddalena Boat | May 5 | 10:00 AM – ~5:00 PM | Depart Palau |
+| Cala Gonone Boat | May 8 | 9:30 AM – ~4:30 PM | Gulf of Orosei |
 
 ---
 
@@ -86,6 +86,7 @@ Easy, low-stress day to recover from overnight flight
 **Arrival (~9:30 AM)**
 - Land at Heathrow
 - Heathrow Express → Paddington (~15 min)
+- Drop bags / check-in
 
 ---
 
@@ -93,10 +94,10 @@ Easy, low-stress day to recover from overnight flight
 
 Paddington → Hyde Park → Buckingham Palace → Westminster
 
-- 🌳 Hyde Park
-- 👑 Buckingham Palace
-- 🕰️ Big Ben
-- 🌉 Thames walk
+- 🌳 Hyde Park stroll  
+- 👑 Buckingham Palace  
+- 🕰️ Big Ben & Parliament  
+- 🌉 Thames walk  
 
 ---
 
@@ -107,14 +108,14 @@ Paddington → Hyde Park → Buckingham Palace → Westminster
 
 ### 🌙 Night Strategy
 - Sleep by **8:30–9:00 PM**
-- Prep for early flight next day
+- Prep for early flight next morning (~5:00 AM departure)
 
 ---
 
 ## ⚠️ Tips
-- Keep it light
-- Stay central or near Paddington
-- Early airport departure (~5:00 AM)
+- Keep it light  
+- Avoid over-scheduling  
+- Stay near Paddington or central  
 
 ---
 
@@ -124,59 +125,67 @@ Paddington → Hyde Park → Buckingham Palace → Westminster
 
 ## 🌴 May 3 – Arrival (Sardinia)
 - Land Olbia → Drive to Porto Cervo (~35 min)
+- Pick up rental car
 - Relax + light dinner
 
 ---
 
 ## 🏖️ May 4 – Beach + Agriturismo
-- Spiaggia del Principe
+- Spiaggia del Principe  
 - Capriccioli Beach  
-- 🍷 Agriturismo dinner (best night)
+- 🍷 Agriturismo dinner (best night for full experience)
 
 ---
 
 ## ⛵ May 5 – La Maddalena
-- Boat: 10:00 – 17:00
-- Evening: relax
+- Drive to Palau (~40 min)
+- Boat: 10:00 – 17:00  
+- Evening: relaxed dinner
 
 ---
 
 ## 🌿 May 6 – Flex Day
-- San Pantaleo OR Capo Testa
+- San Pantaleo OR Capo Testa  
+- Beach / pool day  
 - Light day before travel
 
 ---
 
 ## 🏞️ May 7 – Canyon + Sunset
-- Drive inland (~2.5 hrs)
-- Hike Gorropu (~2–3 hrs)
+- Depart ~8:30 AM  
+- Drive inland (~2.5 hrs)  
+- Hike Gorropu (~2–3 hrs)  
 - 🌅 Codula Fuili dinner (7:30 PM)
 
 ---
 
 ## 🌊 May 8 – Boat + Transfer
-- Cala Gonone boat (9:30 AM)
-- Drive to Olbia (~1.5 hrs)
+- Cala Gonone boat (9:30 AM – ~4:30 PM)  
+- Drive to Olbia (~1.5 hrs)  
+- Check-in Delta Hotel  
 
 ---
 
 ## 🎶 May 9 – Sardinia → Paris
-- Flight to Paris
-- 🎶 Rufus Du Sol Concert
+- Flight to Paris  
+- 🎶 Rufus Du Sol Concert  
 
 ---
 
 ## 🗼🎶 May 10 – Paris
 **Day**
-- Eiffel Tower / Seine / Le Marais
+- Eiffel Tower  
+- Seine walk  
+- Le Marais  
 
 **Night**
-- 🎶 Rufus Du Sol Concert
+- 🎶 Rufus Du Sol Concert  
 
 ---
 
 ## ✈️ May 11 – Return
-- Business class flight CDG → EWR
+- Business class flight CDG → EWR  
+- Easy morning departure  
 
 ---
 
@@ -184,6 +193,7 @@ Paddington → Hyde Park → Buckingham Palace → Westminster
 
 ## 🌅 Codula Fuili (Highlight)
 - Cliffside sunset dinner  
+- Multi-course Sardinian meal  
 - Time: 7:30 PM  
 - Sunset: ~8:20 PM  
 
@@ -223,15 +233,16 @@ https://maps.google.com/?q=Cala+Gonone+to+Olbia
 
 - Book Codula Fuili early  
 - Leave early for boat days  
-- Parking fills in Cala Gonone  
-- Roads narrow at night  
-- Keep Gorropu hike short  
+- Cala Gonone parking fills early  
+- Roads are narrow → drive slow at night  
+- Keep Gorropu hike short (travel day)  
 
 ---
 
 # 🔥 Trip Vibe
 
 👉 Luxury + Adventure + Music  
+
 - Beaches + boats  
 - Mountains + hiking  
 - Sunset dining  
