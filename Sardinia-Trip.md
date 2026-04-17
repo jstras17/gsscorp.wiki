@@ -19,7 +19,7 @@
 | Category        | Details |
 |----------------|--------|
 | 🗓️ Dates       | May 1 – May 11, 2026 |
-| 🇬🇧 Stopover   | London (1 night) |
+| 🇬🇧 London     | May 2 (1 day stopover) |
 | 🇮🇹 Sardinia   | May 3 – May 9 |
 | 🇫🇷 Paris      | May 9 – May 11 |
 | ✈️ Flight Class | Business / First Class |
@@ -61,6 +61,7 @@
 
 | Date | Day Plan | Night Plan |
 |------|---------|-----------|
+| May 2 | London sightseeing 🇬🇧 | Early night |
 | May 3 | Arrive → Porto Cervo | Marina dinner |
 | May 4 | Beaches | Agriturismo 🍷 |
 | May 5 | La Maddalena ⛵ | Relax |
@@ -73,11 +74,55 @@
 
 ---
 
+# 🇬🇧 May 2 – London Stopover
+
+## ✨ Goal
+Easy, low-stress day to recover from overnight flight
+
+---
+
+### ☀️ Day Plan
+
+**Arrival (~9:30 AM)**
+- Land at Heathrow
+- Heathrow Express → Paddington (~15 min)
+
+---
+
+### 🚶‍♂️ Walkable Route
+
+Paddington → Hyde Park → Buckingham Palace → Westminster
+
+- 🌳 Hyde Park
+- 👑 Buckingham Palace
+- 🕰️ Big Ben
+- 🌉 Thames walk
+
+---
+
+### 🍽️ Dinner
+- Casual pub or nearby restaurant
+
+---
+
+### 🌙 Night Strategy
+- Sleep by **8:30–9:00 PM**
+- Prep for early flight next day
+
+---
+
+## ⚠️ Tips
+- Keep it light
+- Stay central or near Paddington
+- Early airport departure (~5:00 AM)
+
+---
+
 # 📅 Daily Breakdown
 
 ---
 
-## 🌴 May 3 – Arrival
+## 🌴 May 3 – Arrival (Sardinia)
 - Land Olbia → Drive to Porto Cervo (~35 min)
 - Relax + light dinner
 
@@ -117,22 +162,21 @@
 
 ## 🎶 May 9 – Sardinia → Paris
 - Flight to Paris
-- Evening: **Rufus Du Sol Concert**
+- 🎶 Rufus Du Sol Concert
 
 ---
 
-## 🗼🎶 May 10 – Paris + Concert
+## 🗼🎶 May 10 – Paris
 **Day**
-- Eiffel Tower / Le Marais / Seine walk
+- Eiffel Tower / Seine / Le Marais
 
 **Night**
-- **Rufus Du Sol Concert (Night 2)**
+- 🎶 Rufus Du Sol Concert
 
 ---
 
 ## ✈️ May 11 – Return
 - Business class flight CDG → EWR
-- Relaxed departure
 
 ---
 
@@ -189,7 +233,7 @@ https://maps.google.com/?q=Cala+Gonone+to+Olbia
 
 👉 Luxury + Adventure + Music  
 - Beaches + boats  
-- Mountains + hikes  
+- Mountains + hiking  
 - Sunset dining  
 - Paris nightlife  
 
