@@ -5,12 +5,12 @@
 
 ## ✨ Trip Highlights
 
-- ⛵ **La Maddalena Catamaran (May 5)**
-- 🏞️ **Gorropu Canyon Hike (May 7)**
-- 🌊 **Gulf of Orosei Boat Day (May 8)**
-- 🍷 **Cliffside Dinner at Codula Fuili**
-- 🏖️ **Costa Smeralda Beaches**
-- 🗼 **Paris Finale**
+- ⛵ La Maddalena Catamaran (May 5)
+- 🏞️ Gorropu Canyon Hike (May 7)
+- 🌊 Cala Gonone Boat Day (May 8)
+- 🍷 Cliffside Dinner at Codula Fuili
+- 🎶 Rufus Du Sol Concerts (May 9 & 10)
+- ✈️ Premium Cabin Flights Throughout
 
 ---
 
@@ -22,18 +22,18 @@
 | 🇬🇧 Stopover   | London (1 night) |
 | 🇮🇹 Sardinia   | May 3 – May 9 |
 | 🇫🇷 Paris      | May 9 – May 11 |
-| 🚗 Travel Style | Rental Car + Day Trips |
+| ✈️ Flight Class | Business / First Class |
 
 ---
 
-## ✈️ Flights
+## ✈️ Flights (Premium Cabin)
 
-| Route | Flight | Time |
-|------|--------|------|
-| EWR → LHR | BA0188 | May 1 @ 9:25 PM |
-| LHR → OLB | BA0592 | May 3 @ 7:00 AM |
-| OLB → CDG | — | May 9 @ 11:35 AM |
-| CDG → EWR | Air France | May 11 @ 12:30 PM |
+| Route | Airline | Class | Time |
+|------|--------|------|------|
+| EWR → LHR | British Airways | Business | May 1 @ 9:25 PM |
+| LHR → OLB | British Airways | First | May 3 @ 7:00 AM |
+| OLB → CDG | Air France | First | May 9 @ 11:35 AM |
+| CDG → EWR | Air France | Business | May 11 @ 12:30 PM |
 
 ---
 
@@ -42,8 +42,9 @@
 | Location | Dates | Notes |
 |----------|------|------|
 | Porto Cervo | May 3–7 | 4-night base |
-| Cala Gonone | May 7–8 | TBD (Costa Dorada reserved) |
+| Cala Gonone | May 7–8 | Costa Dorada (reserved) |
 | Olbia | May 8–9 | Delta Hotel |
+| Paris | May 9–11 | TBD |
 
 ---
 
@@ -56,17 +57,19 @@
 
 ---
 
-# 🗺️ Itinerary Overview (Quick View)
+# 🗺️ Itinerary Overview
 
 | Date | Day Plan | Night Plan |
 |------|---------|-----------|
-| May 3 | Arrive Olbia → Porto Cervo | Marina dinner |
-| May 4 | Beaches | Agriturismo dinner 🍷 |
-| May 5 | La Maddalena boat ⛵ | Relax |
-| May 6 | Flex / explore | Nice dinner |
-| May 7 | Drive + Gorropu hike 🏞️ | Codula Fuili 🌅 |
-| May 8 | Cala Gonone boat 🌊 | Olbia stay |
-| May 9 | Fly to Paris ✈️ | Explore Paris |
+| May 3 | Arrive → Porto Cervo | Marina dinner |
+| May 4 | Beaches | Agriturismo 🍷 |
+| May 5 | La Maddalena ⛵ | Relax |
+| May 6 | Flex day | Nice dinner |
+| May 7 | Gorropu hike 🏞️ | Codula Fuili 🌅 |
+| May 8 | Cala Gonone boat 🌊 | Olbia |
+| May 9 | Fly to Paris ✈️ | 🎶 Rufus concert |
+| May 10 | Paris sightseeing 🗼 | 🎶 Rufus concert |
+| May 11 | Fly home ✈️ | — |
 
 ---
 
@@ -74,123 +77,90 @@
 
 ---
 
-## 🌴 May 3 – Arrival Day
-**Day**
-- Land in Olbia
-- Pick up rental car
-- Drive to Porto Cervo (~35 min)
-
-**Night**
-- Walk marina
-- Casual dinner
-- Early night (jet lag recovery)
+## 🌴 May 3 – Arrival
+- Land Olbia → Drive to Porto Cervo (~35 min)
+- Relax + light dinner
 
 ---
 
-## 🏖️ May 4 – Beach + Agriturismo Night
-**Day**
-- Spiaggia del Principe  
+## 🏖️ May 4 – Beach + Agriturismo
+- Spiaggia del Principe
 - Capriccioli Beach  
-
-**Night (Highlight) 🍷**
-- Agriturismo dinner (best night for this)
-- Authentic Sardinian experience
+- 🍷 Agriturismo dinner (best night)
 
 ---
 
-## ⛵ May 5 – La Maddalena Boat Day
-**Day**
-- Drive to Palau (~40 min)  
-- Catamaran (10:00 AM – 5:00 PM)
-
-**Night**
-- Relaxed dinner in Porto Cervo
+## ⛵ May 5 – La Maddalena
+- Boat: 10:00 – 17:00
+- Evening: relax
 
 ---
 
 ## 🌿 May 6 – Flex Day
-**Options**
-- San Pantaleo village  
-- Capo Testa scenic drive  
-- Beach / pool day  
-
-**Night**
-- Nice dinner
+- San Pantaleo OR Capo Testa
 - Light day before travel
 
 ---
 
-## 🏞️ May 7 – Canyon + Sunset Dinner
-**Day**
-- Depart ~8:30 AM  
-- Drive inland (~2.5 hrs)  
-- Hike **Gola di Gorropu (~2–3 hrs)**  
-
-**Night 🌅**
-- Dinner: **Agriturismo Codula Fuili**
-- Sunset ~8:20 PM (perfect timing)
+## 🏞️ May 7 – Canyon + Sunset
+- Drive inland (~2.5 hrs)
+- Hike Gorropu (~2–3 hrs)
+- 🌅 Codula Fuili dinner (7:30 PM)
 
 ---
 
-## 🌊 May 8 – Cala Gonone Boat
+## 🌊 May 8 – Boat + Transfer
+- Cala Gonone boat (9:30 AM)
+- Drive to Olbia (~1.5 hrs)
+
+---
+
+## 🎶 May 9 – Sardinia → Paris
+- Flight to Paris
+- Evening: **Rufus Du Sol Concert**
+
+---
+
+## 🗼🎶 May 10 – Paris + Concert
 **Day**
-- Boat tour (9:30 AM – ~4:30 PM)
+- Eiffel Tower / Le Marais / Seine walk
 
 **Night**
-- Drive to Olbia (~1.5 hrs)
-- Check-in Delta Hotel
-- Easy dinner
+- **Rufus Du Sol Concert (Night 2)**
 
 ---
 
-## ✈️ May 9 – Sardinia → Paris
-- Flight at 11:35 AM
-- Arrive Paris
-- Light exploring
+## ✈️ May 11 – Return
+- Business class flight CDG → EWR
+- Relaxed departure
 
 ---
 
-# 🍽️ Food Highlight
+# 🍽️ Key Dining
 
-## 🌅 Agriturismo Codula Fuili (MUST DO)
-- Cliffside overlooking sea  
-- Sunset dinner experience  
-- Multi-course traditional meal  
-
-⏰ Timing:
-- Arrive: **7:15 PM**
-- Dinner: **7:30 PM**
-- Sunset: **~8:20 PM**
+## 🌅 Codula Fuili (Highlight)
+- Cliffside sunset dinner  
+- Time: 7:30 PM  
+- Sunset: ~8:20 PM  
 
 ---
 
-# 🗺️ Useful Google Maps Routes
+# 🗺️ Google Maps Routes
 
-### 🚗 Key Drives
-
-- **Olbia → Porto Cervo**  
+- Olbia → Porto Cervo  
 https://maps.google.com/?q=Olbia+to+Porto+Cervo  
 
-- **Porto Cervo → Palau (Boat Day)**  
-https://maps.google.com/?q=Porto+Cervo+to+Palau+Sardinia  
+- Porto Cervo → Palau  
+https://maps.google.com/?q=Porto+Cervo+to+Palau  
 
-- **Porto Cervo → Gorropu Canyon**  
+- Porto Cervo → Gorropu  
 https://maps.google.com/?q=Gola+di+Gorropu  
 
-- **Gorropu → Cala Gonone**  
+- Gorropu → Cala Gonone  
 https://maps.google.com/?q=Gorropu+to+Cala+Gonone  
 
-- **Cala Gonone → Olbia**  
+- Cala Gonone → Olbia  
 https://maps.google.com/?q=Cala+Gonone+to+Olbia  
-
----
-
-# 🥾 Activity Notes
-
-## Gorropu Canyon
-- ~2–3 hour hike (keep it light)
-- Bring water + sneakers
-- Do NOT overextend (travel day)
 
 ---
 
@@ -205,29 +175,22 @@ https://maps.google.com/?q=Cala+Gonone+to+Olbia
 
 ---
 
-# ⚠️ Key Decisions
-
-## Night of May 7
-- [ ] Stay at Costa Dorada (easy)
-- [ ] Stay at agriturismo (experience)
-
----
-
 # 💡 Pro Tips
 
-- Book agriturismo early  
+- Book Codula Fuili early  
 - Leave early for boat days  
-- Parking fills quickly in Cala Gonone  
-- Roads = narrow at night → drive slow  
+- Parking fills in Cala Gonone  
+- Roads narrow at night  
 - Keep Gorropu hike short  
 
 ---
 
-# 🔥 Overall Trip Strategy
+# 🔥 Trip Vibe
 
-👉 Balance:
-- **Relaxation (Costa Smeralda)**  
-- **Adventure (Gorropu + boats)**  
-- **Experience (agriturismo dinner)**  
+👉 Luxury + Adventure + Music  
+- Beaches + boats  
+- Mountains + hikes  
+- Sunset dining  
+- Paris nightlife  
 
 ---
