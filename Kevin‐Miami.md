@@ -1,31 +1,31 @@
-# Kevin — Miami
+# Kevin — Miami 🍾
 
-> **Status:** Working draft — nothing locked yet, all in discussion
+> **Status:** Working draft — nothing locked yet, all in discussion 🍾
 
 ---
 
-## Friday — Arrival
+## Friday — Arrival 🍾
 - Arrive at the house
 - **Dinner:** Private chef at the house
 
-## Saturday — Yacht Day
+## Saturday — Yacht Day 🍾🍾
 - **Afternoon:** Yacht charter with captain
   - Able to pull up on a beach, island, etc.
   - Captain sending over options — going for something very solid
-- **After yacht:** Maybe a few cocktails on the ocean
+- **After yacht:** Maybe a few cocktails on the ocean 🍾
 - **Back at the house:**
   - Chef greets us with apps + ceviche as we walk in
-  - Chef dinner at the house
+  - Chef dinner at the house 🍾
 
-## Sunday — Chill Day
+## Sunday — Chill Day 🍾
 - Full-on chill — pool, house, etc.
 - Head out later in the day:
   - Tiki bar
   - Beachside band
-  - Or something along those lines
+  - Or something along those lines 🍾
 
-## Monday — Departure
-- Parting tequila shots all around 🥃
+## Monday — Departure 🍾
+- Parting tequila shots all around 🥃🍾
 
 ---
 
