@@ -19,7 +19,7 @@
   + Chef greets us with apps + ceviche as we walk in
   + Chef dinner at the house 🍾
 * **Suggestion from Claude:** *"What happens on the yacht stays on the yacht"*
-* **Hey dum dum, this would be the best night for hookers and blow, just saying** ⚓
+* **Brett said we should remove the "Hey dum dum, this would be the best night for hookers and blow, just saying" line** ⚓
 
 ## Sunday — Chill Day 🍾
 
