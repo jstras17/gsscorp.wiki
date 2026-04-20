@@ -19,6 +19,7 @@
   + Chef greets us with apps + ceviche as we walk in
   + Chef dinner at the house 🍾
 * **Suggestion from Claude:** *"What happens on the yacht stays on the yacht"*
+* Brett needs a hug... 🤗
 
 ## Sunday — Chill Day 🍾
 
