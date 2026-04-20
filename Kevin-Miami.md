@@ -20,6 +20,7 @@
   + Chef dinner at the house 🍾
 * **Suggestion from Claude:** *"What happens on the yacht stays on the yacht"*
 * Brett needs a hug... 🤗
+* Reminder to Brett: be very careful in the bathroom... iykyk 🚽
 
 ## Sunday — Chill Day 🍾
 
