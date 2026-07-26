@@ -86,11 +86,13 @@ No car needed — it's all downhill from the hotel.
 | 9:30 AM | Rideshare XL → SEA, shuttle to rental center, **pick up van** |
 | 10:15 AM | Depart — I-90 E over Snoqualmie Pass |
 | 12:30 PM | **Yakima** — lunch + wine tasting |
-| 4:00 PM | Depart Yakima, I-82 N |
-| 4:40 PM | **Ellensburg — Walmart grocery pickup** 🧊 buy a cooler + ice here |
-| 5:15 PM | I-90 E |
-| 6:15 PM | **Cave B** (Exit 143, Silica Rd) — dinner at Tendrils |
-| 8:25 PM | **Condo, Crescent Bar** |
+| 3:15 PM | Depart Yakima, I-82 N |
+| 3:55 PM | **Ellensburg — Walmart grocery pickup** 🧊 buy a cooler + ice here |
+| 4:25 PM | I-90 E |
+| 5:20 PM | 🍷 **Cave B** (Exit 143, Silica Rd) — tasting |
+| 6:30 PM | Depart Cave B |
+| 6:55 PM | **Condo, Crescent Bar** — check in, groceries into the fridge |
+| 7:30 PM | 🍽️ **Dinner — the clubhouse at Sunserra** |
 
 ### 🍇 Yakima Tasting Options
 
@@ -119,16 +121,16 @@ Here's all we actually need:
 
 | Meal | Covered by |
 |------|-----------|
-| Thu dinner | Tendrils at Cave B |
+| Thu dinner | 🏌️ **The clubhouse at Sunserra** |
 | Fri + Sat + Sun dinner | On the road / at the venue |
 | Sat + Sun food | The chefs — we just supply ingredients |
-| Breakfast, any day | 🏌️ **Golf clubhouse restaurant** + **general store** — breakfast sandwiches on site |
+| Breakfast, any day | 🏌️ **Sunserra clubhouse** + **general store** — breakfast sandwiches on site |
 
 Because the clubhouse and general store handle breakfast sandwiches, the breakfast line on the Walmart order should be minimal — coffee, fruit, whatever people want in the condo. Not a full spread.
 
-> ⚠️ **Cave B tasting room likely closes at 6 PM** — book **dinner at Tendrils** rather than counting on a walk-in.
+> ⚠️ **Cave B tasting room likely closes at 6 PM.** That's why we're out of Yakima by 3:15 — it buys a real tasting window instead of a 10-minute scramble. Confirm their hours before locking the day.
 >
-> 🧊 **Cold chain:** groceries ride ~3 hours in a 90°+ van. The cooler is not optional.
+> 🧊 **Cold chain:** groceries ride ~3 hours in a 90°+ van. The cooler is not optional. Groceries go into the condo fridge *before* we head to dinner.
 
 ---
 
@@ -138,7 +140,7 @@ Because the clubhouse and general store handle breakfast sandwiches, the breakfa
 |------|---|
 | 9:00 AM – 1:00 PM | **4 hours on the Columbia** — pontoon + waverunners |
 | 1:30 PM | Late lunch at the condo, shower, reset |
-| 4:30 PM | Depart for The Gorge |
+| **5:00 – 5:30 PM** | 🚐 **Depart for The Gorge** |
 | ~7:30 PM | 🎸 **DAVE MATTHEWS BAND** |
 
 > 🌅 Sunset over the gorge is ~7:35 PM. Be in your seats before it.
@@ -148,14 +150,14 @@ Because the clubhouse and general store handle breakfast sandwiches, the breakfa
 ## 🏊 Saturday, Sept 5 — Pool + DMB Night 2
 
 - ☀️ All day — **poolside, private chef + bartender**
-- 4:30 PM — depart for the venue
+- 🚐 **5:00 – 5:30 PM — depart for the venue**
 - 🎸 **DMB, Night 2**
 
 ---
 
 ## 🏊 Sunday, Sept 6 — Pool + DMB Night 3
 
-Same as Saturday.
+Same as Saturday — pool, chef, bartender, **depart 5:00 – 5:30 PM**.
 
 🎸 **DMB, Night 3** — final night. DMB traditionally sends off Labor Day weekend big. Plan on a full show.
 
@@ -211,7 +213,7 @@ Clear-bag policy and restrictions on what you can bring to the lawn. Check the c
 |---|------|-------|
 | 1 | 🎸 **DMB 3-night tickets** + parking pass | The anchor |
 | 2 | 🍣 **Sushi Kashiba** | Reserve first — hardest to get |
-| 3 | 🍷 **Tendrils at Cave B** | Thu dinner |
+| 3 | 🏌️ **Clubhouse at Sunserra** | Thu dinner, ~7:30 PM |
 | 4 | 👨‍🍳 **Private chef + bartender** | Sat + Sun. Quincy/Wenatchee vendor, book early for a holiday weekend. **Get their ingredient list before the Walmart order** |
 | 5 | 🚤 **Marina** | Pontoon + waverunners, Fri AM |
 | 6 | 🏨 **Willows Lodge** + **Barking Frog** + **couples massages** | Spa slots on a checkout morning go fast |
