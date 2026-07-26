@@ -100,6 +100,32 @@ No car needed — it's all downhill from the hotel.
 | Wilridge, Naches Heights | Prettiest — big valley views, +20 min |
 | Zillah / Wapato — Two Mountain, Treveri | Best juice, +40 min backtrack |
 
+### 🛒 Pro Tip — Walmart Pickup
+
+**Order ahead for pickup.** It's a quick in-and-out stop and it keeps a grocery run from eating an hour of the drive day.
+
+**Keep the order small. We ALWAYS get too much food.** 🙃
+
+Here's all we actually need:
+
+| Buy | Notes |
+|-----|-------|
+| 🍳 **Breakfast** | Light — see below, we don't need much |
+| 🥨 **Snacks** | Light. Poolside grazing, not meals |
+| 🥩 **Sat + Sun chef food** | The real list — hand it to the chefs to cook |
+| 🥤 **Drinks** | Bulk it here, it's the cheap stop |
+
+**We are NOT buying:** lunches, dinners, or anything for Thursday or Friday.
+
+| Meal | Covered by |
+|------|-----------|
+| Thu dinner | Tendrils at Cave B |
+| Fri + Sat + Sun dinner | On the road / at the venue |
+| Sat + Sun food | The chefs — we just supply ingredients |
+| Breakfast, any day | 🏌️ **Golf clubhouse restaurant** + **general store** — breakfast sandwiches on site |
+
+Because the clubhouse and general store handle breakfast sandwiches, the breakfast line on the Walmart order should be minimal — coffee, fruit, whatever people want in the condo. Not a full spread.
+
 > ⚠️ **Cave B tasting room likely closes at 6 PM** — book **dinner at Tendrils** rather than counting on a walk-in.
 >
 > 🧊 **Cold chain:** groceries ride ~3 hours in a 90°+ van. The cooler is not optional.
@@ -186,12 +212,12 @@ Clear-bag policy and restrictions on what you can bring to the lawn. Check the c
 | 1 | 🎸 **DMB 3-night tickets** + parking pass | The anchor |
 | 2 | 🍣 **Sushi Kashiba** | Reserve first — hardest to get |
 | 3 | 🍷 **Tendrils at Cave B** | Thu dinner |
-| 4 | 👨‍🍳 **Private chef + bartender** | Sat + Sun. Quincy/Wenatchee vendor, book early for a holiday weekend |
+| 4 | 👨‍🍳 **Private chef + bartender** | Sat + Sun. Quincy/Wenatchee vendor, book early for a holiday weekend. **Get their ingredient list before the Walmart order** |
 | 5 | 🚤 **Marina** | Pontoon + waverunners, Fri AM |
 | 6 | 🏨 **Willows Lodge** + **Barking Frog** + **couples massages** | Spa slots on a checkout morning go fast |
 | 7 | 🍇 **Mark Ryan** | Tasting reservation |
 | 8 | 🚐 **Rental van** | SEA pickup Thu 9/3, SEA return Tue 9/8 |
-| 9 | 🛒 **Walmart pickup slot** | Ellensburg, ~4:45 PM Thu |
+| 9 | 🛒 **Walmart pickup slot** | Ellensburg, ~4:45 PM Thu. Keep the order small — breakfast, light snacks, chef ingredients, drinks |
 
 ---
 
